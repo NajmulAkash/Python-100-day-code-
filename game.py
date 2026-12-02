@@ -1,5 +1,5 @@
 import random
-computer=random.randint(1,3)
+computer=random.randint(1,100)
 print("Computer na 1,100 tak ka besh ma number soj leya ha :")
 print("Ab tum quest karo :")
 for i in range (5):
