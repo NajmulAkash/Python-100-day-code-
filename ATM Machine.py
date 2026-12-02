@@ -16,5 +16,5 @@ if(usercheck==2):
 
 if(usercheck==3): 
     usersubtracion=int(input("Enter your subtraction Balance : "))
-    print(f"yane balance fusat ha :{paise-usersubtracion},{paise}")
+    print(f"yare balance youth bake : :{paise-usersubtracion}")
     
