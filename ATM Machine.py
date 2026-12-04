@@ -1,20 +1,14 @@
-paise=1000
-one=print(" 1 Balance check karo")
-two=print(" 2 Balance add karo")
-three=print(" 3 Balance nekalo")
-four=print("Balance bahir nekalo")
-
-usercheck=int(input("Enter your Balances : "))
-if(usercheck==1):
-    print(f"Your Balance is {paise}")
-
-
-if(usercheck==2):
-    useradd=int(input("Enter your add Balances"))
-    print(f"You and paise :{paise+useradd}")
-
-
-if(usercheck==3): 
-    usersubtracion=int(input("Enter your subtraction Balance : "))
-    print(f"yare balance youth bake : :{paise-usersubtracion}")
-    
+a=500
+print("1 check balance ")
+print("2 add balance ")
+print("3 sub balance ")
+check=int(input("Enter choose the number : "))
+for i in range(4):
+ if check==1:
+    print(a)
+ elif check==2:
+    add=int(input("Enter your add balance :"))
+    print(a+add)
+ elif check==3:
+    sub=int(input("Enter your subtraction balace :"))
+    print(a-sub)
