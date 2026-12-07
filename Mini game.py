@@ -8,5 +8,6 @@ if insam==1:
     if computer=="Pather":
         print("Ap game git gaya ha")
         print(computer)
-    else:
-      print("fail")
+else:
+    print("Fail")
+
